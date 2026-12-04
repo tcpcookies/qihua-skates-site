@@ -396,3 +396,7 @@ footer p { color: #9aa0af; font-size: .9rem; }
 .prow__media .modepanel { padding: 30px; gap: 18px; }
 .prow__media .modepanel figcaption { font-size: .82rem; }
 .prow__media .modepanel figcaption small { font-size: .74rem; }
+
+/* gear panel: stretch rows so the panel does not look half-empty in the tall media box */
+.prow__media .kitpanel { grid-auto-rows: 1fr; align-content: stretch; }
+.prow__media .kitpanel div { font-size: .8rem; gap: 9px; }
